@@ -1,1 +1,1 @@
-# Don't forget to star the project!
+Don't forget to star the project!
